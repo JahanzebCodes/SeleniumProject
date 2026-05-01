@@ -1,0 +1,235 @@
+{
+  "uid" : "4dbd993c95d5c27",
+  "name" : "Scrape DCCS Course Name and Fees",
+  "fullName" : "Tests.test_course_extract_allure.TestCourseScraping#test_dccs_course",
+  "historyId" : "a5bf0d58c96352ccd3f03cb440462414",
+  "time" : {
+    "start" : 1777321405630,
+    "stop" : 1777321425748,
+    "duration" : 20118
+  },
+  "status" : "passed",
+  "flaky" : false,
+  "newFailed" : false,
+  "beforeStages" : [ {
+    "name" : "driver",
+    "time" : {
+      "start" : 1777321398936,
+      "stop" : 1777321405628,
+      "duration" : 6692
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false,
+    "hasContent" : false,
+    "stepsCount" : 0
+  } ],
+  "testStage" : {
+    "status" : "passed",
+    "steps" : [ {
+      "name" : "Open URL: https://stage.alnafi.com/courses/diploma-in-cloud-cyber-security",
+      "time" : {
+        "start" : 1777321405632,
+        "stop" : 1777321415693,
+        "duration" : 10061
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "attachmentsCount" : 0,
+      "shouldDisplayMessage" : false,
+      "hasContent" : false,
+      "stepsCount" : 0
+    }, {
+      "name" : "Close popup if present",
+      "time" : {
+        "start" : 1777321415693,
+        "stop" : 1777321422980,
+        "duration" : 7287
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ {
+        "uid" : "b9648d24ea4e7aab",
+        "name" : "Popup Status",
+        "source" : "b9648d24ea4e7aab.txt",
+        "type" : "text/plain",
+        "size" : 12
+      } ],
+      "parameters" : [ ],
+      "attachmentsCount" : 1,
+      "shouldDisplayMessage" : false,
+      "hasContent" : true,
+      "stepsCount" : 0
+    }, {
+      "name" : "Extract course name",
+      "time" : {
+        "start" : 1777321422980,
+        "stop" : 1777321423060,
+        "duration" : 80
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ {
+        "uid" : "e23d0f86bf531de4",
+        "name" : "Course Name",
+        "source" : "e23d0f86bf531de4.txt",
+        "type" : "text/plain",
+        "size" : 77
+      } ],
+      "parameters" : [ ],
+      "attachmentsCount" : 1,
+      "shouldDisplayMessage" : false,
+      "hasContent" : true,
+      "stepsCount" : 0
+    }, {
+      "name" : "Scroll to fee section",
+      "time" : {
+        "start" : 1777321423060,
+        "stop" : 1777321425112,
+        "duration" : 2052
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "attachmentsCount" : 0,
+      "shouldDisplayMessage" : false,
+      "hasContent" : false,
+      "stepsCount" : 0
+    }, {
+      "name" : "Extract fee cards",
+      "time" : {
+        "start" : 1777321425115,
+        "stop" : 1777321425514,
+        "duration" : 399
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ {
+        "uid" : "58160d8b33cebe64",
+        "name" : "Extracted Fees",
+        "source" : "58160d8b33cebe64.txt",
+        "type" : "text/plain",
+        "size" : 76
+      } ],
+      "parameters" : [ ],
+      "attachmentsCount" : 1,
+      "shouldDisplayMessage" : false,
+      "hasContent" : true,
+      "stepsCount" : 0
+    }, {
+      "name" : "Assert course name not empty",
+      "time" : {
+        "start" : 1777321425748,
+        "stop" : 1777321425748,
+        "duration" : 0
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "attachmentsCount" : 0,
+      "shouldDisplayMessage" : false,
+      "hasContent" : false,
+      "stepsCount" : 0
+    }, {
+      "name" : "Assert at least one fee plan found",
+      "time" : {
+        "start" : 1777321425748,
+        "stop" : 1777321425748,
+        "duration" : 0
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "attachmentsCount" : 0,
+      "shouldDisplayMessage" : false,
+      "hasContent" : false,
+      "stepsCount" : 0
+    } ],
+    "attachments" : [ {
+      "uid" : "70f2c9ad5cb78960",
+      "name" : "DCCS - Final State",
+      "source" : "70f2c9ad5cb78960.png",
+      "type" : "image/png",
+      "size" : 88670
+    } ],
+    "parameters" : [ ],
+    "attachmentsCount" : 4,
+    "shouldDisplayMessage" : false,
+    "hasContent" : true,
+    "stepsCount" : 7
+  },
+  "afterStages" : [ {
+    "name" : "driver::0",
+    "time" : {
+      "start" : 1777321425753,
+      "stop" : 1777321430273,
+      "duration" : 4520
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false,
+    "hasContent" : false,
+    "stepsCount" : 0
+  } ],
+  "labels" : [ {
+    "name" : "epic",
+    "value" : "Al-Nafi Course Scraper"
+  }, {
+    "name" : "story",
+    "value" : "DCCS Course"
+  }, {
+    "name" : "severity",
+    "value" : "critical"
+  }, {
+    "name" : "feature",
+    "value" : "Course Fee Extraction"
+  }, {
+    "name" : "parentSuite",
+    "value" : "Tests"
+  }, {
+    "name" : "suite",
+    "value" : "test_course_extract_allure"
+  }, {
+    "name" : "subSuite",
+    "value" : "TestCourseScraping"
+  }, {
+    "name" : "host",
+    "value" : "Dell-5593"
+  }, {
+    "name" : "thread",
+    "value" : "18404-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "Tests.test_course_extract_allure"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ ],
+  "links" : [ ],
+  "hidden" : true,
+  "retry" : true,
+  "extra" : {
+    "categories" : [ ],
+    "tags" : [ ]
+  },
+  "source" : "4dbd993c95d5c27.json",
+  "parameterValues" : [ ]
+}

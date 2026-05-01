@@ -1,0 +1,43 @@
+{
+  "uid" : "98d3104e051c652961429bf95fa0b5d6",
+  "name" : "suites",
+  "children" : [ {
+    "name" : "Tests",
+    "children" : [ {
+      "name" : "test_course_extract_allure",
+      "children" : [ {
+        "name" : "TestCourseScraping",
+        "children" : [ {
+          "name" : "Scrape AiOps Course Name and Fees",
+          "uid" : "7c8ff97592caab90",
+          "parentUid" : "65b361984b621020a71b144e2b2e9026",
+          "status" : "passed",
+          "time" : {
+            "start" : 1777322026123,
+            "stop" : 1777322047733,
+            "duration" : 21610
+          },
+          "flaky" : false,
+          "newFailed" : false,
+          "parameters" : [ ]
+        }, {
+          "name" : "Scrape DCCS Course Name and Fees",
+          "uid" : "e5fa7677555ff77a",
+          "parentUid" : "65b361984b621020a71b144e2b2e9026",
+          "status" : "passed",
+          "time" : {
+            "start" : 1777322026234,
+            "stop" : 1777322047764,
+            "duration" : 21530
+          },
+          "flaky" : false,
+          "newFailed" : false,
+          "parameters" : [ ]
+        } ],
+        "uid" : "65b361984b621020a71b144e2b2e9026"
+      } ],
+      "uid" : "2c920de5e8b81859b4d65314f5ea9547"
+    } ],
+    "uid" : "902c53be0755ed2c5e3076a8d5ce2e49"
+  } ]
+}

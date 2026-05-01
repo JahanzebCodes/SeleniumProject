@@ -1,0 +1,1 @@
+[{"uid":"ff05f81472a17054","name":"Scrape AiOps Course Name and Fees","time":{"start":1777323865132,"stop":1777323884134,"duration":19002},"status":"passed","severity":"critical"},{"uid":"dd7e41cd0e554a77","name":"Scrape DCCS Course Name and Fees","time":{"start":1777323890018,"stop":1777323909755,"duration":19737},"status":"passed","severity":"critical"}]

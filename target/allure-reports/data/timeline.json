@@ -1,0 +1,111 @@
+{
+  "uid" : "ab17fc5a4eb3bca4b216b548c7f9fcbc",
+  "name" : "timeline",
+  "children" : [ {
+    "name" : "Dell-5593",
+    "children" : [ {
+      "name" : "18404-MainThread",
+      "children" : [ {
+        "name" : "Scrape DCCS Course Name and Fees",
+        "uid" : "4dbd993c95d5c27",
+        "parentUid" : "edb69f27807845da2ce318328e637411",
+        "status" : "passed",
+        "time" : {
+          "start" : 1777321405630,
+          "stop" : 1777321425748,
+          "duration" : 20118
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ ]
+      } ],
+      "uid" : "edb69f27807845da2ce318328e637411"
+    }, {
+      "name" : "11088-MainThread",
+      "children" : [ {
+        "name" : "Scrape AiOps Course Name and Fees",
+        "uid" : "323f5212b17d597a",
+        "parentUid" : "c3d1ed426865e21b40cecfd1a17fcd91",
+        "status" : "passed",
+        "time" : {
+          "start" : 1777321824127,
+          "stop" : 1777321844847,
+          "duration" : 20720
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ ]
+      } ],
+      "uid" : "c3d1ed426865e21b40cecfd1a17fcd91"
+    }, {
+      "name" : "11064-MainThread",
+      "children" : [ {
+        "name" : "Scrape AiOps Course Name and Fees",
+        "uid" : "fe44728414ca91d2",
+        "parentUid" : "31a73205a4b1afd9574156508d7e6247",
+        "status" : "passed",
+        "time" : {
+          "start" : 1777321407336,
+          "stop" : 1777321427644,
+          "duration" : 20308
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ ]
+      } ],
+      "uid" : "31a73205a4b1afd9574156508d7e6247"
+    }, {
+      "name" : "7300-MainThread",
+      "children" : [ {
+        "name" : "Scrape DCCS Course Name and Fees",
+        "uid" : "2fe7508e22ea1a77",
+        "parentUid" : "8a1cd1b14f78f1386ea29f230b22bae0",
+        "status" : "passed",
+        "time" : {
+          "start" : 1777321823968,
+          "stop" : 1777321844362,
+          "duration" : 20394
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ ]
+      } ],
+      "uid" : "8a1cd1b14f78f1386ea29f230b22bae0"
+    }, {
+      "name" : "10308-MainThread",
+      "children" : [ {
+        "name" : "Scrape AiOps Course Name and Fees",
+        "uid" : "7c8ff97592caab90",
+        "parentUid" : "199781ceaca1e73aaacc363b54beba09",
+        "status" : "passed",
+        "time" : {
+          "start" : 1777322026123,
+          "stop" : 1777322047733,
+          "duration" : 21610
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ ]
+      } ],
+      "uid" : "199781ceaca1e73aaacc363b54beba09"
+    }, {
+      "name" : "27988-MainThread",
+      "children" : [ {
+        "name" : "Scrape DCCS Course Name and Fees",
+        "uid" : "e5fa7677555ff77a",
+        "parentUid" : "0ec7a5dad9634dce1efab59c55281dc2",
+        "status" : "passed",
+        "time" : {
+          "start" : 1777322026234,
+          "stop" : 1777322047764,
+          "duration" : 21530
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ ]
+      } ],
+      "uid" : "0ec7a5dad9634dce1efab59c55281dc2"
+    } ],
+    "uid" : "eb696dfc0cbe8452545cf0e2cba51f2e"
+  } ]
+}

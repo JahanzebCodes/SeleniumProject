@@ -1,0 +1,47 @@
+{
+  "uid" : "b1a8273437954620fa374b796ffaacdd",
+  "name" : "behaviors",
+  "children" : [ {
+    "name" : "Al-Nafi Course Scraper",
+    "children" : [ {
+      "name" : "Course Fee Extraction",
+      "children" : [ {
+        "name" : "AiOps Course",
+        "children" : [ {
+          "name" : "Scrape AiOps Course Name and Fees",
+          "uid" : "7c8ff97592caab90",
+          "parentUid" : "d65537a1fc7efff0380bcdfc48c1cd35",
+          "status" : "passed",
+          "time" : {
+            "start" : 1777322026123,
+            "stop" : 1777322047733,
+            "duration" : 21610
+          },
+          "flaky" : false,
+          "newFailed" : false,
+          "parameters" : [ ]
+        } ],
+        "uid" : "d65537a1fc7efff0380bcdfc48c1cd35"
+      }, {
+        "name" : "DCCS Course",
+        "children" : [ {
+          "name" : "Scrape DCCS Course Name and Fees",
+          "uid" : "e5fa7677555ff77a",
+          "parentUid" : "654ca09b64f0a18b7b0a8e636b5dfefa",
+          "status" : "passed",
+          "time" : {
+            "start" : 1777322026234,
+            "stop" : 1777322047764,
+            "duration" : 21530
+          },
+          "flaky" : false,
+          "newFailed" : false,
+          "parameters" : [ ]
+        } ],
+        "uid" : "654ca09b64f0a18b7b0a8e636b5dfefa"
+      } ],
+      "uid" : "68afac9c611b38cc5a10e11cf5c93d7d"
+    } ],
+    "uid" : "250ba009e88438defb14e8c48d675700"
+  } ]
+}

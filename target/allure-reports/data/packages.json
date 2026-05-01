@@ -1,0 +1,35 @@
+{
+  "uid" : "83edc06c07f9ae9e47eb6dd1b683e4e2",
+  "name" : "packages",
+  "children" : [ {
+    "name" : "Tests.test_course_extract_allure",
+    "children" : [ {
+      "name" : "Scrape AiOps Course Name and Fees",
+      "uid" : "7c8ff97592caab90",
+      "parentUid" : "aaf6083917276a8fbe460fb8414c3e44",
+      "status" : "passed",
+      "time" : {
+        "start" : 1777322026123,
+        "stop" : 1777322047733,
+        "duration" : 21610
+      },
+      "flaky" : false,
+      "newFailed" : false,
+      "parameters" : [ ]
+    }, {
+      "name" : "Scrape DCCS Course Name and Fees",
+      "uid" : "e5fa7677555ff77a",
+      "parentUid" : "aaf6083917276a8fbe460fb8414c3e44",
+      "status" : "passed",
+      "time" : {
+        "start" : 1777322026234,
+        "stop" : 1777322047764,
+        "duration" : 21530
+      },
+      "flaky" : false,
+      "newFailed" : false,
+      "parameters" : [ ]
+    } ],
+    "uid" : "Tests.test_course_extract_allure"
+  } ]
+}
